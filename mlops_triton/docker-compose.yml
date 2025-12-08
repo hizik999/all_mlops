@@ -1,0 +1,29 @@
+version: "3.9"
+
+services:
+  triton:
+    image: nvcr.io/nvidia/tritonserver:24.03-py3
+    command: [
+      "tritonserver",
+      "--model-repository=/models",
+      "--strict-model-config=false"
+    ]
+    volumes:
+      - ./triton/model_repository:/models
+    ports:
+      - "8000:8000"
+      - "8001:8001"
+      - "8002:8002"
+
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.fastapi
+    environment:
+      - TRITON_URL=triton:8000
+    depends_on:
+      - triton
+    ports:
+      - "8080:8000"
+    restart: unless-stopped

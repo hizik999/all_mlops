@@ -1,0 +1,38 @@
+name: "yolo_seg"
+platform: "onnxruntime_onnx"
+max_batch_size: 16
+
+input [
+  {
+    name: "input"
+    data_type: TYPE_FP32
+    dims: [3, -1, -1]
+  }
+]
+
+output [
+  {
+    name: "out" 
+    data_type: TYPE_FP32
+    dims: [21, -1, -1]
+  },
+  {
+    name: "aux"
+    data_type: TYPE_FP32
+    dims: [21, -1, -1]
+  }
+]
+
+instance_group [
+  {
+    kind: KIND_CPU
+    count: 1
+  }
+]
+
+dynamic_batching {
+  preferred_batch_size: [ 2, 4, 8 ]
+  max_queue_delay_microseconds: 5000
+}
+
+default_model_filename: "model.onnx"
