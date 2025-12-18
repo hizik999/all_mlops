@@ -1,0 +1,16 @@
+*** Measurement Settings ***
+  Batch size: 4
+  Service Kind: Triton
+  Using "time_windows" mode for stabilization
+  Measurement window: 2000 msec
+  Latency limit: 0 msec
+  Concurrency limit: 8 concurrent requests
+  Using synchronous calls for inference
+  Stabilizing using average latency
+
+Request concurrency: 1
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+No valid requests recorded within time interval. Please use a larger time window.

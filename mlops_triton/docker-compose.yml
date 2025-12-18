@@ -27,3 +27,12 @@ services:
     ports:
       - "8080:8000"
     restart: unless-stopped
+
+  triton_sdk:
+    image: nvcr.io/nvidia/tritonserver:24.03-py3-sdk
+    platform: "linux/amd64"
+    command: ["/bin/bash", "-c", "mkdir -p /workspace/perf_logs && tail -f /dev/null"]
+
+    volumes:
+      - ./perf_logs:/workspace/perf_logs
+      - ./test_scripts:/workspace/test_scripts

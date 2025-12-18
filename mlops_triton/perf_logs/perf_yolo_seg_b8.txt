@@ -1,0 +1,14 @@
+*** Measurement Settings ***
+  Batch size: 8
+  Service Kind: Triton
+  Using "time_windows" mode for stabilization
+  Measurement window: 2000 msec
+  Latency limit: 0 msec
+  Concurrency limit: 8 concurrent requests
+  Using synchronous calls for inference
+  Stabilizing using average latency
+
+Request concurrency: 1
+Failed to maintain requested inference load. Worker thread(s) failed to generate concurrent requests.
+Thread [0] had error: Socket closed
+

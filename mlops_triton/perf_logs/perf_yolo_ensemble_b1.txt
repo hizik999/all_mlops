@@ -1,0 +1,2 @@
+error: failed to get model metadata: DNS resolution failed for mlops_triton-triton-1:8001: C-ares status is not ARES_SUCCESS qtype=A name=mlops_triton-triton-1 is_balancer=0: Domain name not found
+

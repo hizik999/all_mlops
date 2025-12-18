@@ -1,0 +1,58 @@
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: Triton
+  Using "time_windows" mode for stabilization
+  Measurement window: 2000 msec
+  Latency limit: 0 msec
+  Concurrency limit: 8 concurrent requests
+  Using synchronous calls for inference
+  Stabilizing using average latency
+
+Request concurrency: 1
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+  Client: 
+    Request count: 3
+    Throughput: 0.415218 infer/sec
+    Avg latency: 2319824 usec (standard deviation 20964 usec)
+    p50 latency: 2321369 usec
+    p90 latency: 2339974 usec
+    p95 latency: 2339974 usec
+    p99 latency: 2339974 usec
+    Avg gRPC time: 2281534 usec ((un)marshal request/response 1260 usec + response wait 2280274 usec)
+  Server: 
+    Inference count: 3
+    Execution count: 3
+    Successful request count: 3
+    Avg request latency: 2168371 usec (overhead 12301 usec + queue 5455 usec + compute input 50 usec + compute infer 2128584 usec + compute output 21980 usec)
+
+Request concurrency: 2
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+  Client: 
+    Request count: 3
+    Throughput: 0.415031 infer/sec
+    Avg latency: 4380673 usec (standard deviation 92239 usec)
+    p50 latency: 4352644 usec
+    p90 latency: 4483676 usec
+    p95 latency: 4483676 usec
+    p99 latency: 4483676 usec
+    Avg gRPC time: 4339790 usec ((un)marshal request/response 1531 usec + response wait 4338259 usec)
+  Server: 
+    Inference count: 3
+    Execution count: 3
+    Successful request count: 3
+    Avg request latency: 4195977 usec (overhead 17117 usec + queue 2035515 usec + compute input 37 usec + compute infer 2120379 usec + compute output 22929 usec)
+
+Request concurrency: 3
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+WARNING: Pass contained only one request, so sample latency standard deviation will be infinity (UINT64_MAX).
+No valid requests recorded within time interval. Please use a larger time window.
